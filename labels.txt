@@ -1,0 +1,23 @@
+missing values:
+aptitude
+logical_reasoning_score
+favourite_subject 
+prefers_team_or_solo
+personality_type
+
+
+q1: How will you fill missing values for numeric columns?
+ans: see first both are related to each other like aptitude and logical reasoning if both are not mentioned means i will taking the mean of individual columns and i will calculate in that way
+if one is mentioned and other is not means if the aptitude score is more i will keep the logical also more same with less and medium or else rather than exact equal i will maintain the 90% of one with the other that is already given 
+
+q2:How will you fill missing values for categorical columns
+ans:using mode
+
+q3:Favourite Subject Cleaning Strategy
+ans:i will write the full name in lower case and then in missing places i will add mode data only 
+
+q4: prefers_team_or_solo Cleaning Strategy
+ans: same here changing into lower case and then missing values with mode
+
+q5: personality_type Cleaning Strategy
+ans: yeah for this i will consider only three types introver,ambivert and extrovert and i think label encoding is best for this with removing one column to prevent dummy var trap

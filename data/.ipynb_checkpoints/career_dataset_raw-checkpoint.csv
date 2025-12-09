@@ -1,0 +1,401 @@
+aptitude_score,logical_reasoning_score,math_interest,coding_interest,creativity_score,communication_score,enjoys_research,enjoys_teaching,favourite_subject,prefers_team_or_solo,personality_type,career_label
+51.0,92.0,10,7,4,6,9,2,Physics,Solo,EXTROVERT ,Web Developer
+86.0,74.0,10,7,4,3,7,7,cs,Solo ,EXTROVERT ,Cybersecurity Analyst
+2.0,21.0,4,1,7,5,1,4,,solo,EXTROVERT ,Business Analyst
+32.0,75.0,9,5,8,0,10,10,cs,solo,introvert,Data Scientist
+41.0,,2,6,3,8,2,4,Biology,,introvert,Web Developer
+50.0,,6,4,8,6,1,3,English,Team,introvert,Software Engineer
+88.0,,1,9,8,9,4,1,Commerce,TEAM ,Extrovert,Teacher
+83.0,91.0,6,7,2,0,3,1,Computer Science,Solo ,EXTROVERT ,Business Analyst
+3.0,1.0,5,5,9,3,5,1,Sci ,team,,Cybersecurity Analyst
+89.0,,1,9,3,7,6,8,Math,solo,EXTROVERT ,Software Engineer
+61.0,39.0,4,1,4,7,9,8,Commerce,solo,,Business Analyst
+59.0,40.0,0,8,6,8,7,0,Sci ,team,introvert,Software Engineer
+7.0,87.0,10,2,0,7,2,2,,TEAM ,EXTROVERT ,Business Analyst
+32.0,4.0,9,6,9,8,6,8,Physics,Solo,introvert,Graphic Designer
+71.0,11.0,1,0,6,6,7,4,Biology,,,Cybersecurity Analyst
+98.0,43.0,7,5,10,2,0,2,,team,introvert,Business Analyst
+100.0,,2,0,4,9,6,6,Sci ,Solo ,,Teacher
+26.0,8.0,9,9,2,6,0,3,Biology,solo,Extrovert,Graphic Designer
+95.0,3.0,4,6,6,10,3,6,cs,Team,Extrovert,Teacher
+58.0,85.0,1,9,8,4,5,3,Biology,,Ambivert,Web Developer
+29.0,61.0,10,9,6,8,6,0,English,,Introvert,Teacher
+0.0,26.0,8,3,8,2,6,5,math,TEAM ,Ambivert,Graphic Designer
+71.0,26.0,8,4,0,2,9,7,Sci ,,,Graphic Designer
+78.0,58.0,5,7,8,3,0,0,Biology,solo,EXTROVERT ,Software Engineer
+57.0,51.0,6,1,2,0,4,0,math,solo,Ambivert,Web Developer
+55.0,80.0,10,0,1,1,5,6,math,team,Extrovert,Business Analyst
+100.0,95.0,0,0,2,1,4,9,Physics,Solo ,Ambivert,Business Analyst
+31.0,69.0,6,3,6,10,7,10,cs,,EXTROVERT ,Cybersecurity Analyst
+16.0,37.0,7,4,3,1,5,5,Math,TEAM ,Ambivert,Teacher
+10.0,15.0,0,8,10,5,2,3,math,team,Ambivert,Business Analyst
+58.0,35.0,2,9,2,2,3,6,Art,,Ambivert,Cybersecurity Analyst
+51.0,32.0,7,6,1,7,0,10,math,Solo ,EXTROVERT ,Software Engineer
+91.0,56.0,8,1,6,9,2,6,Physics,team,Ambivert,Data Scientist
+15.0,89.0,8,3,0,1,0,4,Computer Science,team,introvert,Cybersecurity Analyst
+36.0,31.0,10,6,8,8,2,2,,,Extrovert,Software Engineer
+47.0,79.0,2,3,7,5,7,0,,solo,EXTROVERT ,Web Developer
+23.0,74.0,0,7,3,5,7,3,Computer Science,team,Introvert,Cybersecurity Analyst
+98.0,88.0,2,8,1,1,1,5,Art,solo,Extrovert,Software Engineer
+34.0,79.0,8,3,0,3,0,4,Commerce,Solo,Ambivert,Cybersecurity Analyst
+47.0,19.0,7,7,6,2,0,0,,Solo ,EXTROVERT ,Teacher
+47.0,75.0,10,2,5,6,5,5,Biology,TEAM ,Extrovert,Teacher
+50.0,53.0,7,10,10,1,4,0,Art,solo,Extrovert,Teacher
+27.0,63.0,0,4,2,3,2,0,math,team,Introvert,Cybersecurity Analyst
+16.0,43.0,4,5,2,8,4,7,Art,TEAM ,Ambivert,Business Analyst
+92.0,45.0,4,2,0,3,4,6,math,TEAM ,Introvert,Web Developer
+32.0,66.0,1,8,9,5,9,2,math,team,Ambivert,Data Scientist
+45.0,23.0,1,5,6,1,10,9,Sci ,TEAM ,EXTROVERT ,Web Developer
+1.0,89.0,0,7,0,8,10,5,Sci ,team,Ambivert,Web Developer
+47.0,38.0,9,6,9,2,1,8,Sci ,solo,introvert,Business Analyst
+23.0,12.0,9,6,8,3,3,0,cs,TEAM ,,Cybersecurity Analyst
+7.0,15.0,2,6,1,1,6,5,Computer Science,TEAM ,Ambivert,Teacher
+,,2,8,9,5,9,9,cs,Solo ,introvert,Cybersecurity Analyst
+85.0,48.0,3,9,5,5,10,4,Art,team,EXTROVERT ,Business Analyst
+96.0,7.0,4,4,6,3,5,3,Biology,TEAM ,EXTROVERT ,Business Analyst
+93.0,46.0,2,6,7,3,1,9,Biology,Solo ,,Web Developer
+29.0,18.0,0,7,2,9,6,9,Commerce,solo,Ambivert,Web Developer
+,100.0,9,4,6,8,4,0,cs,solo,introvert,Teacher
+57.0,,9,0,1,5,8,7,Physics,Solo,Ambivert,Data Scientist
+0.0,15.0,6,4,5,6,2,9,Math,TEAM ,Ambivert,Business Analyst
+15.0,50.0,4,5,8,4,0,3,cs,team,Introvert,Graphic Designer
+68.0,75.0,9,9,4,6,3,0,Computer Science,Team,EXTROVERT ,Graphic Designer
+93.0,100.0,6,9,9,5,4,3,Math,Team,introvert,Teacher
+33.0,51.0,9,9,2,9,0,7,Commerce,TEAM ,Extrovert,Software Engineer
+68.0,3.0,7,6,1,0,10,3,Physics,TEAM ,introvert,Business Analyst
+23.0,11.0,1,2,0,0,2,10,Computer Science,solo,Introvert,Software Engineer
+100.0,11.0,2,0,0,7,9,10,Computer Science,Solo,,Business Analyst
+43.0,28.0,1,2,1,2,6,0,Sci ,Solo ,EXTROVERT ,Graphic Designer
+89.0,7.0,9,9,9,1,2,8,Math,solo,,Cybersecurity Analyst
+6.0,67.0,9,4,1,10,7,3,Computer Science,Solo ,,Web Developer
+88.0,20.0,8,3,9,4,8,7,Computer Science,,EXTROVERT ,Software Engineer
+63.0,98.0,0,2,3,1,0,6,Sci ,solo,Introvert,Business Analyst
+95.0,23.0,6,4,0,6,6,8,Biology,solo,EXTROVERT ,Data Scientist
+98.0,29.0,0,0,3,8,5,10,,,introvert,Software Engineer
+18.0,48.0,3,8,2,8,6,3,math,team,EXTROVERT ,Teacher
+82.0,,9,4,4,2,8,3,Computer Science,TEAM ,Introvert,Web Developer
+84.0,99.0,4,6,8,6,4,9,Biology,Solo ,Extrovert,Business Analyst
+57.0,38.0,9,4,2,6,10,10,Biology,TEAM ,Extrovert,Teacher
+17.0,75.0,8,9,9,0,5,6,Math,TEAM ,EXTROVERT ,Teacher
+45.0,12.0,7,9,8,1,10,9,Sci ,Team,EXTROVERT ,Graphic Designer
+65.0,4.0,4,5,2,7,0,5,Sci ,Team,Ambivert,Cybersecurity Analyst
+16.0,70.0,8,3,3,5,2,5,Math,TEAM ,Extrovert,Cybersecurity Analyst
+38.0,90.0,9,9,2,6,2,1,math,team,Extrovert,Web Developer
+91.0,57.0,3,7,8,6,0,2,Biology,,,Business Analyst
+76.0,91.0,8,0,8,7,0,5,Art,solo,Introvert,Data Scientist
+5.0,57.0,4,5,4,10,4,3,Biology,Team,Ambivert,Graphic Designer
+98.0,18.0,3,8,1,8,0,0,Art,Solo ,,Web Developer
+53.0,2.0,6,8,10,9,7,5,,Team,Introvert,Cybersecurity Analyst
+75.0,23.0,4,7,9,3,9,7,Art,,EXTROVERT ,Graphic Designer
+57.0,59.0,1,4,8,3,10,5,English,Solo,introvert,Cybersecurity Analyst
+62.0,16.0,8,0,4,3,2,5,Commerce,solo,Ambivert,Graphic Designer
+81.0,68.0,8,1,9,7,1,10,English,,Ambivert,Web Developer
+4.0,32.0,5,0,1,0,10,4,English,Team,EXTROVERT ,Teacher
+25.0,62.0,8,5,10,10,0,0,math,,introvert,Cybersecurity Analyst
+97.0,98.0,0,4,6,5,0,4,math,,Introvert,Data Scientist
+94.0,4.0,5,2,4,6,4,4,Commerce,Team,Extrovert,Teacher
+36.0,73.0,9,2,0,4,8,0,Computer Science,,EXTROVERT ,Web Developer
+50.0,44.0,3,0,0,7,1,7,Physics,TEAM ,introvert,Teacher
+38.0,25.0,9,1,5,5,2,10,Computer Science,Solo ,introvert,Software Engineer
+49.0,11.0,0,5,4,10,8,0,English,Team,,Teacher
+46.0,22.0,4,4,1,10,2,6,English,Solo ,Extrovert,Business Analyst
+37.0,63.0,1,5,1,1,1,10,Math,solo,introvert,Business Analyst
+50.0,62.0,1,3,8,5,0,7,cs,,introvert,Cybersecurity Analyst
+78.0,29.0,6,9,2,0,4,3,Math,solo,Introvert,Web Developer
+9.0,55.0,0,9,0,3,7,4,cs,Solo ,Extrovert,Data Scientist
+33.0,,5,4,1,10,10,10,Computer Science,,Ambivert,Business Analyst
+22.0,54.0,10,5,7,3,7,3,math,Solo,,Graphic Designer
+55.0,24.0,2,2,10,1,9,2,Computer Science,team,introvert,Web Developer
+18.0,20.0,4,1,9,5,4,5,Sci ,solo,,Business Analyst
+0.0,4.0,8,9,1,0,9,10,cs,,,Business Analyst
+72.0,25.0,8,8,5,7,10,0,Art,solo,introvert,Data Scientist
+25.0,35.0,0,7,0,2,3,7,English,,EXTROVERT ,Web Developer
+85.0,13.0,9,6,7,1,9,10,Math,,Introvert,Data Scientist
+55.0,6.0,2,6,10,1,9,5,Commerce,Solo,EXTROVERT ,Cybersecurity Analyst
+98.0,14.0,8,6,4,9,6,8,math,Solo,Extrovert,Teacher
+16.0,85.0,9,8,0,3,8,3,math,TEAM ,EXTROVERT ,Data Scientist
+9.0,66.0,8,1,3,5,1,7,English,TEAM ,EXTROVERT ,Business Analyst
+39.0,82.0,9,8,4,5,3,9,English,team,Introvert,Business Analyst
+63.0,97.0,10,7,10,5,4,8,Math,Solo,Introvert,Web Developer
+32.0,52.0,5,4,5,5,6,3,Biology,TEAM ,Introvert,Software Engineer
+93.0,74.0,7,6,8,6,2,2,Biology,team,Ambivert,Teacher
+30.0,39.0,4,3,7,5,1,3,Physics,team,,Data Scientist
+91.0,74.0,3,5,5,0,7,5,math,TEAM ,Ambivert,Web Developer
+50.0,,8,1,10,7,9,2,English,solo,Introvert,Software Engineer
+44.0,43.0,4,5,9,5,3,2,Commerce,Solo ,Ambivert,Software Engineer
+83.0,96.0,3,0,0,9,5,4,,solo,introvert,Graphic Designer
+10.0,,3,10,2,0,5,1,Computer Science,Team,EXTROVERT ,Graphic Designer
+9.0,4.0,6,9,1,7,1,3,Physics,Team,EXTROVERT ,Data Scientist
+64.0,62.0,4,8,0,8,10,7,Biology,,Ambivert,Cybersecurity Analyst
+37.0,34.0,0,4,1,4,7,10,math,TEAM ,,Data Scientist
+8.0,33.0,2,2,0,7,5,7,Math,,introvert,Graphic Designer
+10.0,100.0,2,4,4,4,2,10,Computer Science,TEAM ,introvert,Graphic Designer
+77.0,25.0,3,8,9,8,1,7,,Solo,Extrovert,Cybersecurity Analyst
+71.0,38.0,7,2,5,0,6,0,,team,Introvert,Graphic Designer
+24.0,16.0,0,6,1,4,7,7,math,TEAM ,,Teacher
+50.0,38.0,2,5,5,2,6,2,Commerce,Solo,introvert,Teacher
+71.0,41.0,3,0,3,6,10,3,Computer Science,Solo ,Introvert,Web Developer
+28.0,37.0,8,0,4,10,6,0,Computer Science,Solo ,introvert,Data Scientist
+67.0,85.0,1,9,4,10,9,0,Computer Science,Solo ,EXTROVERT ,Software Engineer
+37.0,12.0,3,7,3,7,7,4,Sci ,,Ambivert,Software Engineer
+28.0,46.0,3,1,10,2,2,3,Commerce,TEAM ,,Cybersecurity Analyst
+35.0,25.0,10,10,4,3,10,9,Math,Team,,Data Scientist
+37.0,5.0,7,6,9,10,9,7,Art,team,Extrovert,Cybersecurity Analyst
+61.0,81.0,8,0,7,10,3,3,,Solo,Introvert,Cybersecurity Analyst
+4.0,36.0,7,9,0,9,8,5,math,Solo,Extrovert,Software Engineer
+,50.0,7,8,5,10,6,0,Biology,solo,Introvert,Web Developer
+45.0,100.0,4,9,3,5,6,8,Sci ,TEAM ,,Data Scientist
+0.0,62.0,5,6,2,7,4,8,Computer Science,Team,Ambivert,Business Analyst
+52.0,8.0,9,3,8,4,9,8,English,solo,Ambivert,Teacher
+34.0,62.0,3,8,9,10,5,1,,TEAM ,introvert,Data Scientist
+6.0,81.0,10,1,10,0,10,10,Art,Team,Ambivert,Business Analyst
+50.0,53.0,7,8,6,3,5,4,,team,Introvert,Web Developer
+87.0,32.0,0,10,5,9,1,4,Sci ,TEAM ,,Graphic Designer
+48.0,70.0,0,3,8,0,3,5,Math,Solo ,Introvert,Business Analyst
+85.0,91.0,7,0,6,0,6,2,Commerce,Solo ,,Data Scientist
+55.0,82.0,0,7,2,1,0,2,Commerce,solo,Ambivert,Web Developer
+46.0,65.0,5,0,1,5,2,3,,Solo,Extrovert,Data Scientist
+0.0,7.0,6,6,2,9,9,2,cs,Solo,Introvert,Teacher
+33.0,96.0,6,6,1,6,7,0,Sci ,Solo,introvert,Teacher
+56.0,66.0,7,6,10,7,5,8,cs,Solo,Ambivert,Business Analyst
+100.0,66.0,2,0,7,1,2,7,Sci ,TEAM ,,Cybersecurity Analyst
+77.0,31.0,7,10,3,3,4,5,,Solo ,Extrovert,Software Engineer
+84.0,13.0,6,1,6,9,6,0,Computer Science,solo,Extrovert,Business Analyst
+22.0,84.0,2,2,3,1,1,0,,solo,Ambivert,Data Scientist
+46.0,68.0,3,10,9,1,2,6,English,Solo,,Web Developer
+11.0,19.0,4,4,5,8,1,4,English,,Extrovert,Cybersecurity Analyst
+43.0,98.0,3,9,5,7,0,9,Computer Science,Solo,introvert,Graphic Designer
+,29.0,7,10,6,0,1,2,,Team,,Graphic Designer
+80.0,13.0,8,7,1,8,6,8,Commerce,Solo,Introvert,Cybersecurity Analyst
+,21.0,10,3,9,9,1,6,Physics,Team,EXTROVERT ,Graphic Designer
+36.0,74.0,5,1,4,9,3,8,Biology,Solo ,Ambivert,Business Analyst
+37.0,33.0,0,4,8,5,9,6,Commerce,Team,Introvert,Business Analyst
+85.0,84.0,10,8,5,10,7,1,cs,Solo,,Graphic Designer
+11.0,52.0,6,9,0,9,4,9,English,team,,Data Scientist
+45.0,63.0,1,5,10,0,2,4,cs,solo,Extrovert,Software Engineer
+35.0,25.0,4,10,7,10,3,0,Commerce,team,EXTROVERT ,Data Scientist
+58.0,38.0,7,2,5,1,6,7,Sci ,solo,EXTROVERT ,Business Analyst
+21.0,68.0,7,0,9,3,3,2,math,Solo,,Teacher
+98.0,80.0,10,10,1,8,9,1,Computer Science,,Ambivert,Graphic Designer
+72.0,72.0,7,0,0,8,10,7,Biology,solo,,Business Analyst
+41.0,24.0,6,2,2,1,4,2,Computer Science,solo,introvert,Cybersecurity Analyst
+93.0,97.0,2,4,10,10,0,0,,Solo,Extrovert,Web Developer
+73.0,56.0,6,0,7,2,7,4,English,Team,Extrovert,Teacher
+80.0,86.0,4,5,5,7,8,1,Math,team,introvert,Cybersecurity Analyst
+88.0,11.0,10,9,8,9,9,6,math,TEAM ,,Teacher
+16.0,22.0,9,4,5,9,6,4,Art,team,Extrovert,Business Analyst
+6.0,8.0,2,7,1,10,6,1,Math,Solo,EXTROVERT ,Graphic Designer
+94.0,93.0,3,6,2,1,10,9,Computer Science,solo,Introvert,Data Scientist
+16.0,13.0,7,2,1,2,4,10,Sci ,Solo ,EXTROVERT ,Business Analyst
+39.0,89.0,6,6,6,7,0,3,Math,Solo ,Introvert,Cybersecurity Analyst
+92.0,,5,8,1,0,9,1,Art,TEAM ,Extrovert,Software Engineer
+54.0,98.0,9,1,10,6,1,2,cs,Team,EXTROVERT ,Business Analyst
+38.0,,3,0,4,8,7,8,math,TEAM ,Ambivert,Cybersecurity Analyst
+9.0,29.0,8,6,3,4,0,0,Computer Science,Solo,Extrovert,Cybersecurity Analyst
+2.0,,7,1,3,1,4,8,Biology,solo,Introvert,Web Developer
+47.0,64.0,4,8,0,8,7,3,English,,introvert,Web Developer
+11.0,58.0,9,4,4,10,5,6,Art,Solo ,Ambivert,Graphic Designer
+55.0,62.0,7,10,1,8,6,3,math,Team,EXTROVERT ,Data Scientist
+3.0,58.0,7,3,5,4,2,9,Computer Science,TEAM ,Introvert,Web Developer
+97.0,56.0,9,8,0,9,2,7,Sci ,Team,EXTROVERT ,Data Scientist
+5.0,4.0,4,5,6,0,8,2,Biology,,Ambivert,Teacher
+19.0,60.0,10,9,2,1,1,0,math,solo,Ambivert,Software Engineer
+87.0,2.0,2,5,7,8,8,3,English,Solo,Ambivert,Graphic Designer
+13.0,,4,1,10,8,7,2,Biology,Solo ,introvert,Web Developer
+91.0,28.0,8,2,8,1,9,8,cs,solo,Introvert,Data Scientist
+78.0,39.0,8,4,10,10,1,7,Biology,team,EXTROVERT ,Teacher
+78.0,37.0,7,10,4,9,1,5,math,TEAM ,,Business Analyst
+36.0,59.0,4,0,1,7,2,9,,solo,,Software Engineer
+66.0,55.0,7,1,7,10,0,5,Biology,team,introvert,Web Developer
+87.0,18.0,7,0,10,10,8,10,Computer Science,Solo,,Graphic Designer
+44.0,88.0,4,9,3,10,5,6,English,Team,,Web Developer
+4.0,44.0,9,8,2,6,9,9,cs,,,Business Analyst
+31.0,52.0,6,1,3,1,6,1,Sci ,TEAM ,EXTROVERT ,Teacher
+95.0,12.0,10,0,8,0,7,1,cs,solo,EXTROVERT ,Cybersecurity Analyst
+59.0,63.0,7,2,5,2,6,9,Art,Solo ,EXTROVERT ,Graphic Designer
+95.0,97.0,4,5,3,3,3,1,,Solo,Extrovert,Software Engineer
+67.0,90.0,0,5,0,9,5,0,English,Solo,introvert,Graphic Designer
+21.0,89.0,7,10,1,1,3,10,,Solo,Extrovert,Data Scientist
+98.0,51.0,6,10,0,5,2,10,Math,TEAM ,,Data Scientist
+57.0,86.0,9,1,1,3,0,2,Math,Team,EXTROVERT ,Web Developer
+,12.0,8,6,6,10,3,1,math,solo,EXTROVERT ,Cybersecurity Analyst
+46.0,,3,5,10,10,2,0,Art,team,introvert,Cybersecurity Analyst
+55.0,91.0,4,4,10,3,5,2,Art,Solo,Extrovert,Web Developer
+56.0,68.0,2,10,0,9,5,1,cs,TEAM ,EXTROVERT ,Cybersecurity Analyst
+60.0,34.0,0,8,7,1,10,7,English,Solo,,Teacher
+59.0,,8,0,4,7,10,1,math,TEAM ,EXTROVERT ,Software Engineer
+70.0,2.0,4,7,9,2,3,8,English,TEAM ,introvert,Graphic Designer
+93.0,77.0,6,0,3,3,8,5,Math,Solo,EXTROVERT ,Web Developer
+47.0,59.0,5,5,4,4,1,7,Commerce,Solo,Ambivert,Teacher
+71.0,10.0,0,7,4,1,1,5,Physics,TEAM ,EXTROVERT ,Software Engineer
+,31.0,10,8,0,5,8,7,Biology,solo,EXTROVERT ,Teacher
+10.0,85.0,2,7,8,0,8,5,math,TEAM ,EXTROVERT ,Teacher
+,85.0,3,0,9,7,1,0,Computer Science,Team,EXTROVERT ,Cybersecurity Analyst
+1.0,96.0,0,8,0,3,9,5,Art,team,Introvert,Business Analyst
+65.0,37.0,6,9,9,1,1,9,Art,Solo,EXTROVERT ,Business Analyst
+43.0,48.0,7,10,2,10,5,8,Math,Solo,EXTROVERT ,Software Engineer
+5.0,72.0,6,8,1,7,7,1,Computer Science,TEAM ,Ambivert,Software Engineer
+91.0,61.0,3,10,6,10,3,3,Physics,Team,,Cybersecurity Analyst
+5.0,57.0,5,9,2,8,9,10,English,solo,introvert,Graphic Designer
+81.0,11.0,6,8,2,9,2,6,Math,solo,introvert,Business Analyst
+99.0,44.0,7,6,4,6,2,1,cs,Solo ,EXTROVERT ,Graphic Designer
+69.0,17.0,2,5,4,7,8,10,Sci ,,EXTROVERT ,Teacher
+2.0,27.0,9,2,2,5,0,6,Biology,solo,introvert,Software Engineer
+75.0,48.0,4,9,7,3,4,3,,TEAM ,Introvert,Software Engineer
+91.0,19.0,7,1,0,2,8,3,Math,solo,,Data Scientist
+97.0,99.0,1,1,3,5,6,9,math,Team,,Teacher
+57.0,11.0,2,1,7,4,0,2,English,Team,,Software Engineer
+25.0,7.0,3,6,9,1,6,4,Computer Science,,Extrovert,Web Developer
+68.0,37.0,8,5,7,6,8,3,Sci ,Team,EXTROVERT ,Business Analyst
+1.0,69.0,0,10,8,8,1,2,Sci ,TEAM ,EXTROVERT ,Cybersecurity Analyst
+100.0,4.0,0,7,7,3,6,10,English,TEAM ,Introvert,Graphic Designer
+9.0,66.0,5,9,9,8,0,4,,Solo,introvert,Software Engineer
+19.0,7.0,10,0,8,5,3,8,Math,Solo ,,Cybersecurity Analyst
+36.0,,4,4,0,0,7,7,Computer Science,Team,Ambivert,Business Analyst
+27.0,78.0,5,10,3,1,1,8,English,solo,introvert,Cybersecurity Analyst
+36.0,19.0,9,0,6,2,5,4,cs,Team,introvert,Graphic Designer
+,58.0,4,0,0,2,9,3,cs,,EXTROVERT ,Data Scientist
+52.0,87.0,10,10,1,8,1,8,math,solo,EXTROVERT ,Software Engineer
+38.0,94.0,7,10,1,6,5,3,Math,TEAM ,EXTROVERT ,Graphic Designer
+22.0,44.0,3,1,9,6,7,1,Math,Solo,Introvert,Cybersecurity Analyst
+84.0,0.0,6,7,5,4,5,1,Sci ,TEAM ,Extrovert,Business Analyst
+64.0,,6,6,9,10,9,1,Physics,Solo,Ambivert,Web Developer
+81.0,16.0,9,7,7,0,10,7,English,Solo ,EXTROVERT ,Business Analyst
+88.0,45.0,3,0,0,2,4,4,Art,TEAM ,,Web Developer
+89.0,61.0,1,1,5,8,0,8,math,Solo,Extrovert,Cybersecurity Analyst
+88.0,47.0,8,4,8,10,3,1,math,team,Introvert,Software Engineer
+3.0,18.0,5,1,1,8,6,2,math,team,introvert,Business Analyst
+74.0,0.0,7,5,6,8,4,0,Sci ,Solo,,Graphic Designer
+75.0,70.0,4,2,8,0,0,0,Art,Solo,Ambivert,Graphic Designer
+34.0,43.0,5,9,10,2,7,9,math,Solo,Ambivert,Cybersecurity Analyst
+65.0,45.0,8,2,4,9,7,1,Physics,solo,,Data Scientist
+69.0,27.0,4,9,8,4,1,4,Biology,team,introvert,Web Developer
+78.0,43.0,3,10,6,5,1,10,math,Team,Introvert,Data Scientist
+42.0,20.0,6,10,6,4,8,3,Sci ,Team,EXTROVERT ,Software Engineer
+74.0,50.0,3,4,5,2,1,3,Physics,solo,introvert,Web Developer
+51.0,26.0,2,7,9,3,1,1,Physics,team,Ambivert,Graphic Designer
+48.0,76.0,3,9,8,10,6,9,Math,Solo,introvert,Teacher
+38.0,12.0,6,7,0,9,9,7,Math,team,EXTROVERT ,Business Analyst
+35.0,83.0,3,5,6,5,0,7,Art,team,Introvert,Web Developer
+,44.0,9,10,6,5,5,4,Commerce,Solo ,EXTROVERT ,Web Developer
+85.0,91.0,8,9,8,9,7,9,,Team,EXTROVERT ,Business Analyst
+41.0,71.0,7,0,9,10,4,3,math,,EXTROVERT ,Data Scientist
+49.0,23.0,2,3,6,9,8,1,Computer Science,Solo,Extrovert,Business Analyst
+18.0,35.0,9,0,6,1,4,0,,,,Cybersecurity Analyst
+98.0,97.0,0,6,4,0,5,4,,TEAM ,,Software Engineer
+14.0,34.0,6,10,9,8,8,8,Math,,introvert,Teacher
+1.0,63.0,2,6,4,1,2,9,math,solo,Extrovert,Business Analyst
+38.0,40.0,0,10,6,7,2,3,Art,solo,Extrovert,Web Developer
+89.0,41.0,6,3,7,4,0,3,math,,Ambivert,Graphic Designer
+2.0,72.0,7,0,10,5,8,6,math,team,,Software Engineer
+67.0,12.0,0,1,4,10,4,7,Math,,Extrovert,Teacher
+71.0,49.0,2,5,9,2,5,5,cs,team,,Business Analyst
+1.0,,6,1,5,0,2,1,Math,Team,Introvert,Business Analyst
+86.0,29.0,3,7,5,9,3,4,Computer Science,solo,Ambivert,Data Scientist
+76.0,92.0,8,6,9,8,6,0,Physics,Solo ,Extrovert,Teacher
+15.0,,7,3,2,6,2,7,Physics,team,Extrovert,Business Analyst
+4.0,83.0,7,7,0,8,4,3,Commerce,,introvert,Data Scientist
+69.0,21.0,1,7,6,0,4,5,Computer Science,Solo,Extrovert,Teacher
+97.0,13.0,3,0,6,1,1,8,cs,TEAM ,Extrovert,Cybersecurity Analyst
+84.0,1.0,10,8,8,0,10,2,Biology,Solo,,Web Developer
+51.0,61.0,6,9,3,1,6,5,Commerce,TEAM ,Ambivert,Web Developer
+34.0,21.0,10,5,4,3,9,0,,team,Ambivert,Teacher
+41.0,37.0,1,2,7,9,5,2,Physics,Team,,Graphic Designer
+79.0,6.0,3,8,4,2,1,10,Physics,Solo,Introvert,Cybersecurity Analyst
+1.0,34.0,1,3,1,9,8,1,Biology,Team,,Cybersecurity Analyst
+,24.0,5,0,3,0,5,3,Physics,TEAM ,EXTROVERT ,Software Engineer
+,2.0,2,8,5,8,4,1,Art,Team,Extrovert,Business Analyst
+,7.0,4,1,3,8,3,3,Biology,,Ambivert,Teacher
+17.0,92.0,5,10,1,6,2,2,Sci ,TEAM ,Introvert,Software Engineer
+4.0,82.0,1,9,8,1,10,1,Math,team,Ambivert,Teacher
+30.0,55.0,8,6,2,8,2,4,math,team,introvert,Business Analyst
+72.0,27.0,2,6,0,3,3,6,Biology,Solo ,EXTROVERT ,Web Developer
+39.0,16.0,4,6,3,3,3,5,cs,solo,Extrovert,Web Developer
+49.0,62.0,4,3,2,6,10,5,cs,team,Ambivert,Web Developer
+13.0,70.0,4,5,4,6,1,10,Physics,team,Introvert,Graphic Designer
+20.0,78.0,4,9,6,9,7,6,Commerce,,,Graphic Designer
+4.0,64.0,4,9,1,4,4,1,Biology,team,Introvert,Graphic Designer
+100.0,44.0,3,0,2,0,10,4,,Solo,Ambivert,Data Scientist
+51.0,54.0,4,9,3,1,3,1,Sci ,Team,introvert,Software Engineer
+98.0,92.0,3,5,9,4,9,0,cs,,EXTROVERT ,Graphic Designer
+63.0,,0,7,8,8,0,1,math,solo,,Web Developer
+59.0,47.0,0,9,1,9,7,4,Math,Solo,Introvert,Business Analyst
+,27.0,10,6,1,7,10,5,,Solo ,Extrovert,Web Developer
+,71.0,0,0,6,7,2,4,Physics,Team,Extrovert,Teacher
+31.0,43.0,0,6,4,7,7,8,Biology,,Extrovert,Cybersecurity Analyst
+86.0,42.0,0,2,7,2,7,0,cs,,Extrovert,Cybersecurity Analyst
+4.0,19.0,4,7,9,3,10,3,Computer Science,TEAM ,,Teacher
+14.0,82.0,6,2,2,10,9,4,Art,,Ambivert,Business Analyst
+4.0,93.0,5,7,9,5,0,7,Sci ,team,EXTROVERT ,Graphic Designer
+24.0,72.0,1,1,2,0,3,3,,Solo,Ambivert,Business Analyst
+77.0,40.0,8,9,6,1,9,4,Computer Science,,Ambivert,Teacher
+35.0,11.0,10,7,1,5,4,1,Biology,Solo,Extrovert,Cybersecurity Analyst
+10.0,9.0,0,7,1,6,8,8,cs,,,Software Engineer
+58.0,77.0,9,8,1,5,3,3,Sci ,solo,,Software Engineer
+84.0,43.0,2,0,7,4,2,9,Art,Solo,Ambivert,Graphic Designer
+31.0,93.0,6,6,0,8,1,4,Math,solo,,Cybersecurity Analyst
+12.0,20.0,7,7,6,6,10,5,English,Team,Ambivert,Cybersecurity Analyst
+21.0,88.0,5,1,1,4,3,10,Biology,Solo ,Ambivert,Cybersecurity Analyst
+49.0,94.0,2,6,7,5,10,4,Computer Science,Solo ,EXTROVERT ,Teacher
+60.0,96.0,7,2,5,2,6,6,Commerce,solo,EXTROVERT ,Web Developer
+24.0,100.0,7,9,9,7,0,4,Biology,TEAM ,introvert,Software Engineer
+2.0,64.0,3,7,2,9,1,10,English,TEAM ,Introvert,Software Engineer
+88.0,9.0,4,6,10,10,1,8,Biology,team,introvert,Business Analyst
+12.0,,8,3,3,5,9,9,Computer Science,,Ambivert,Web Developer
+57.0,53.0,0,8,1,4,8,3,Art,,EXTROVERT ,Cybersecurity Analyst
+74.0,15.0,2,6,5,7,2,4,,solo,Introvert,Cybersecurity Analyst
+57.0,3.0,3,3,9,7,5,2,Math,Solo,Extrovert,Data Scientist
+25.0,36.0,5,4,5,7,6,4,Math,Solo,,Graphic Designer
+73.0,37.0,3,8,3,0,6,6,Computer Science,Solo,Ambivert,Graphic Designer
+3.0,92.0,2,7,4,9,6,3,Art,,introvert,Graphic Designer
+3.0,23.0,1,1,2,2,0,2,Art,Solo ,introvert,Graphic Designer
+21.0,23.0,9,5,4,3,2,3,cs,team,EXTROVERT ,Web Developer
+93.0,54.0,0,6,0,1,3,0,Computer Science,Solo,EXTROVERT ,Teacher
+91.0,46.0,10,8,5,0,0,5,,,Ambivert,Web Developer
+3.0,19.0,10,5,10,6,8,9,Math,solo,Ambivert,Software Engineer
+15.0,68.0,8,3,9,1,2,10,cs,Team,EXTROVERT ,Data Scientist
+93.0,69.0,0,10,2,4,2,9,cs,Team,introvert,Data Scientist
+34.0,45.0,9,2,4,4,3,0,cs,TEAM ,Ambivert,Business Analyst
+20.0,73.0,4,3,5,9,3,6,math,Team,Extrovert,Teacher
+38.0,34.0,0,7,8,3,5,8,Physics,solo,Ambivert,Software Engineer
+53.0,45.0,8,3,7,8,3,4,Art,TEAM ,Introvert,Software Engineer
+,29.0,7,9,5,6,2,6,cs,Team,Extrovert,Web Developer
+91.0,13.0,7,9,5,9,8,5,Computer Science,Solo,introvert,Software Engineer
+43.0,72.0,3,7,10,3,1,9,English,solo,Introvert,Data Scientist
+56.0,20.0,3,1,0,10,6,5,Art,,Extrovert,Graphic Designer
+14.0,81.0,7,10,3,7,6,4,Art,TEAM ,Introvert,Graphic Designer
+41.0,25.0,7,8,4,9,4,1,Art,Solo ,Extrovert,Data Scientist
+68.0,2.0,6,9,4,7,0,2,Sci ,,Introvert,Teacher
+88.0,84.0,8,8,0,1,4,3,Sci ,Solo,introvert,Data Scientist
+70.0,85.0,6,0,0,7,1,9,math,Solo ,,Graphic Designer
+42.0,40.0,6,5,0,0,1,5,math,Team,,Teacher
+69.0,97.0,0,9,4,4,1,5,Physics,team,EXTROVERT ,Software Engineer
+56.0,65.0,9,1,2,6,5,7,English,Solo,Introvert,Cybersecurity Analyst
+39.0,37.0,10,9,2,2,0,6,,,EXTROVERT ,Cybersecurity Analyst
+20.0,19.0,9,3,3,5,7,7,Biology,Solo,,Business Analyst
+84.0,78.0,5,3,10,8,7,9,Physics,solo,,Software Engineer
+27.0,,9,0,1,8,7,2,cs,Team,,Software Engineer
+71.0,43.0,0,9,3,2,5,6,,Solo,Introvert,Business Analyst
+51.0,22.0,8,10,1,10,2,4,Computer Science,Solo,,Business Analyst
+50.0,10.0,7,9,7,7,8,3,Computer Science,Team,Introvert,Web Developer
+100.0,84.0,7,6,8,7,1,9,Sci ,Team,,Graphic Designer
+59.0,83.0,5,1,6,2,2,10,Art,,introvert,Cybersecurity Analyst
+39.0,32.0,0,6,7,4,10,4,math,Solo,Introvert,Cybersecurity Analyst
+3.0,93.0,5,5,2,8,10,6,English,team,Extrovert,Graphic Designer
+15.0,0.0,6,4,4,1,3,5,English,Team,Introvert,Teacher
+94.0,58.0,6,10,4,8,2,0,Math,Solo,introvert,Web Developer
+67.0,24.0,3,1,9,4,2,8,English,team,introvert,Software Engineer
+49.0,5.0,2,8,10,1,8,4,cs,,EXTROVERT ,Graphic Designer
+87.0,97.0,5,2,9,4,7,9,English,Solo,EXTROVERT ,Business Analyst
+61.0,32.0,4,2,3,1,8,2,Commerce,team,introvert,Business Analyst
+46.0,81.0,9,10,8,6,5,0,math,team,Extrovert,Web Developer
+68.0,10.0,10,2,0,3,1,1,math,,introvert,Teacher
+98.0,39.0,7,6,5,8,3,0,,Team,Introvert,Web Developer
+71.0,86.0,2,3,9,8,5,4,English,team,Extrovert,Cybersecurity Analyst
+98.0,56.0,4,4,3,3,0,6,math,,Extrovert,Graphic Designer
+8.0,98.0,1,2,0,5,10,10,,Solo,introvert,Cybersecurity Analyst
+22.0,58.0,10,1,7,5,3,4,Art,solo,,Web Developer
+71.0,61.0,2,2,10,3,0,8,Computer Science,,Extrovert,Business Analyst
+39.0,87.0,9,5,6,5,8,2,Physics,solo,Ambivert,Data Scientist
+50.0,2.0,9,2,8,3,6,8,Commerce,team,introvert,Graphic Designer
+18.0,46.0,3,7,5,4,3,7,Biology,Team,,Teacher
